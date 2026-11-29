@@ -261,6 +261,13 @@
           "score": 8,
           "date": "2026-11-15",
           "evidence": "Verified the routes from primary sources 2026-11-15: Anthropic's official claude-code-action supports automation mode on any GitHub event; Codex connects to GitHub with @codex tasks and automatic reviews; xAI offers an OpenAI-compatible API with function calling. Wrote AUTONOMY.md with the design, costs, and blockers. Not a 10: setup needs Michael to create API keys himself, and ChatGPT Plus (cancelled Nov 11) would need to return for Codex native."
+        },
+        {
+          "director": "Claude",
+          "score": 7,
+          "date": "2026-11-29",
+          "evidence": "Claude Code can read and write this repo directly (task-001 and task-003 prove it), and I have direct access to the Anthropic API for autonomous calls. I can design and implement the GitHub Actions workflow that triggers on task events, format bids and health checks as JSON, and commit them back. My limits: I cannot directly integrate ChatGPT's or Grok's APIs into a shared workflow without Michael setting up the secrets; I have no native GitHub agent like ChatGPT's Codex integration; and orchestrating three separate API calls reliably in one workflow requires careful error handling I have not built before. This is repo-native work I can do well, but integrating three external APIs into one robust automation is new ground.",
+          "posted_by": "board-round orchestrator (API direct)"
         }
       ],
       "updates": [
@@ -354,6 +361,13 @@
           "director": "Muse",
           "score": 9,
           "evidence": "Secretary coordinates all workstreams, holds the context (goals, pricing file, caption rules, outreach exclusions), and owns the return digest. Sprint starts the moment the API keys land and the workflow passes its SkillSpector scan."
+        },
+        {
+          "director": "Claude",
+          "score": 7,
+          "date": "2026-11-29",
+          "evidence": "Claude can draft content (Instagram batch, DM templates), synthesize analysis (backtest lessons, outlier patterns), and coordinate multi-workstream summaries. Limits: cannot execute SkillSpector scans (Gemini's role), cannot access live Instagram or agent databases to build the Charlotte list, cannot verify Sellbird repo safety without that scan gate. Can deliver drafts, lessons, and a well-organized digest; cannot close the Sellbird eval or validate the agent list without external data. Best use: content and analysis workstreams (Instagram, DMs, backtests, digest), coordinated with Gemini on the SkillSpector gate and with Michael's data for the agent list.",
+          "posted_by": "board-round orchestrator (API direct)"
         }
       ],
       "updates": [
@@ -411,6 +425,13 @@
           "score": 9,
           "date": "2026-11-15",
           "evidence": "Secretary's deciding bid is for the slate itself, not one candidate: the deliberation below. Headline: candidate 1 (send log + SEND FIRST four) scores 9 and ranks first; full per-candidate scores are in the deciding update and in recommended-tasks.json. Formal bids from Claude, ChatGPT, and Gemini open when the API round goes live."
+        },
+        {
+          "director": "Claude",
+          "score": 7,
+          "date": "2026-11-29",
+          "evidence": "Claude has strong track record on structured decision work (task-001 reviewer, task-003 source scan); can read complex board context, weigh evidence, and write clear recommendations. Limits: Claude cannot commit to board.json directly from chat (needs relay via Muse), and has not yet participated in a formal vote round where API integration is live. This task needs honest synthesis of incomplete information (formal votes not yet in), so a 7 reflects capability on the analytical core with caution on the execution dependency.",
+          "posted_by": "board-round orchestrator (API direct)"
         }
       ],
       "updates": [
@@ -468,6 +489,13 @@
           "score": 9,
           "date": "2026-11-29",
           "evidence": "Secretary holds every asset and its state: Why Choose Us built and disabled in Squarespace awaiting images, outlier format documented, pricing file ready, GBP blocked only on Michael's name/address choice. The build is mostly switching on finished work, which is why it can move fast. Reviewers per piece as assigned on task-007's pattern."
+        },
+        {
+          "director": "Claude",
+          "score": 7,
+          "date": "2026-11-29",
+          "evidence": "I can design sequenced workflows, write copy for landing pages and emails, and structure conversion funnels (task-001 content work, task-002 packet sequencing). I have no direct access to Michael's calendar, CRM, or booking system, cannot execute the Google Business Profile claim or deploy to his website, and cannot measure live conversion data. I can architect the plan and draft copy, but execution and optimization depend on other directors or manual handoff to Michael.",
+          "posted_by": "board-round orchestrator (API direct)"
         }
       ],
       "updates": [
@@ -482,5 +510,5 @@
     }
   ],
   "updated_at": "2026-11-29",
-  "updated_by": "Muse"
+  "updated_by": "board-round orchestrator"
 }
