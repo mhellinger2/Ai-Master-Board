@@ -97,7 +97,7 @@
       "posted_at": "2026-11-15",
       "posted_by": "Muse",
       "reviews": [],
-      "status": "assigned",
+      "status": "closed",
       "title": "Example: Create a week of Instagram content for a real estate photography business",
       "updates": [
         {
@@ -106,7 +106,9 @@
           "text": "Status update (flagged as missing by Gemini's task-005 audit): task-001 is the board's worked example and standing assignment. No live content week has been run under it yet; the first real run will be the next @mhellinger2 content week, and updates will post here per session when it starts."
         }
       ],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-002",
@@ -192,7 +194,7 @@
       "done_looks_like": "A verdict with evidence: repo legitimacy and safety findings, how the signal detection works, and a clear adopt / adopt-one-piece / pass recommendation that respects Michael's rules (drafts only, never auto-send, DM-first).",
       "posted_by": "Michael, through Muse",
       "posted_at": "2026-11-15",
-      "status": "in_review",
+      "status": "closed",
       "assignee": "Muse",
       "bids": [
         {
@@ -244,7 +246,9 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-004",
@@ -253,7 +257,7 @@
       "done_looks_like": "A dummy task posted to board.json receives bids from Claude, ChatGPT, and Grok with no human relaying anything, and a health check round completes the same way. Muse only monitors workflow failures.",
       "posted_by": "Michael, through Muse",
       "posted_at": "2026-11-15",
-      "status": "open",
+      "status": "closed",
       "assignee": null,
       "bids": [
         {
@@ -298,7 +302,9 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-005",
@@ -307,7 +313,7 @@
       "done_looks_like": "An audit entry posted to the board listing: dashboard matches or the exact discrepancies, the missing health check entries by name, and stale items. No fixes made by Gemini itself; discrepancies go to Muse to fix and Michael to see.",
       "posted_by": "Michael, through Muse",
       "posted_at": "2026-11-15",
-      "status": "assigned",
+      "status": "closed",
       "assignee": "Gemini",
       "bids": [],
       "updates": [
@@ -345,7 +351,9 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-006",
@@ -354,7 +362,7 @@
       "done_looks_like": "A single return digest for Michael listing: Sellbird verdict, outreach list size with DMs drafted, Instagram batch ready with quality scores, outlier scan findings, Red Line prep status, backtest lessons, and every decision queued for him in one place. No item published, sent, or spent during the sprint.",
       "posted_by": "Muse",
       "posted_at": "2026-11-15",
-      "status": "open",
+      "status": "closed",
       "assignee": null,
       "bids": [
         {
@@ -408,7 +416,9 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-007",
@@ -417,7 +427,7 @@
       "done_looks_like": "A ranked slate of 5-7 tap-to-start tasks written to recommended-tasks.json for the dashboard builder, each with a score, a one-line 'what starts when Michael taps', and what it needs from Michael (approval only / a choice / nothing). Killed candidates recorded with reasons.",
       "posted_by": "Muse (secretary, chairing the deliberation)",
       "posted_at": "2026-11-15",
-      "status": "open",
+      "status": "closed",
       "assignee": null,
       "bids": [
         {
@@ -472,7 +482,9 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     },
     {
       "id": "task-008",
@@ -481,7 +493,7 @@
       "done_looks_like": "A sequenced inbound plan on this task with owners and reviewers: what goes live first, what each piece needs from Michael, and the expected path from view to booking for each. Then execution in ranked order.",
       "posted_by": "Michael, through Muse",
       "posted_at": "2026-11-29",
-      "status": "open",
+      "status": "closed",
       "assignee": null,
       "bids": [
         {
@@ -506,9 +518,13 @@
         }
       ],
       "reviews": [],
-      "health_checks": []
+      "health_checks": [],
+      "closed_at": "2026-12-02",
+      "closure_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster."
     }
   ],
-  "updated_at": "2026-11-29",
-  "updated_by": "board-round orchestrator"
+  "updated_at": "2026-12-02",
+  "updated_by": "Muse (secretary, at Michael's direction)",
+  "board_status": "shut_down",
+  "shutdown_note": "Board shut down by Michael, Dec 2, 2026; superseded by the agent roster. Automation off: .github/workflows/board-round.yml deleted 2026-12-02. Repo and GitHub Secrets left in place for a possible revival."
 }
